@@ -3,6 +3,7 @@
 {
 	"name": "TalkForm",
 
+	// NOTE: because codespaces automatically 
 	"dockerFile": "../Dockerfile",
 	// Or use a Dockerfile or Docker Compose file. More info: https://containers.dev/guide/dockerfile
 	// "image": "mcr.microsoft.com/devcontainers/typescript-node:1-18-bullseye",
@@ -40,7 +41,8 @@
 		}
 	},
 
-	// TODO can't get the yarn install within Dockerfile to show up in dev container
+	// TODO can't get the yarn install within Dockerfile to show up in dev container.
+	// This also seems to be what the Microsoft example devcontainers do.
 	"postCreateCommand": "yarn install --frozen-lockfile",
 
 	// Configure tool-specific properties.
